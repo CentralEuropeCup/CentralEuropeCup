@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<title>IPL Central Europe Bench & Deadlift Cup 2026</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+
+<script>
+function switchLang(lang) {
+  document.querySelectorAll('[data-lang]').forEach(el => {
+    el.style.display = el.dataset.lang === lang ? 'block' : 'none';
+  });
+}
+</script>
+</head>
+
+<body onload="switchLang('cs')">
+
+<header>
+  <h1>IPL Central Europe Bench & Deadlift Cup 2026</h1>
+  <p class="highlight">
+    První nominační soutěž na Mr. Olympia Powerlifting v České republice
+  </p>
+
+  <div class="lang">
+    <button onclick="switchLang('cs')">CZ</button>
+    <button onclick="switchLang('en')">EN</button>
+  </div>
+</header>
+
+<!-- CZ -->
+<section data-lang="cs">
+  <h2>Základní informace</h2>
+  <ul>
+    <li><strong>Datum:</strong> Sobota 13. června 2026</li>
+    <li><strong>Místo:</strong> Výstaviště FLORA Olomouc (Moravia Sport Expo)</li>
+    <li><strong>Disciplíny:</strong> Bench Press RAW, Deadlift RAW</li>
+  </ul>
+</section>
+
+<section data-lang="cs">
+  <h2>Pořadatel</h2>
+  <p><strong>Ardenyxx sportovní klub, z.s.</strong></p>
+  <p>ve spolupráci s IPL Česká republika a FČST (Federací Českého Silového Trojboje)</p>
+</section>
+
+<!-- EN -->
+<section data-lang="en">
+  <h2>Basic Information</h2>
+  <ul>
+    <li><strong>Date:</strong> Saturday, June 13, 2026</li>
+    <li><strong>Venue:</strong> FLORA Exhibition Grounds, Olomouc</li>
+    <li><strong>Disciplines:</strong> Bench Press RAW, Deadlift RAW</li>
+  </ul>
+</section>
+
+<section data-lang="en">
+  <h2>Organizer</h2>
+  <p><strong>Ardenyxx Sport Club</strong></p>
+  <p>in cooperation with IPL Czech Republic and FČST</p>
+</section>
+
+<section>
+  <h2>Mr. Olympia</h2>
+  <p>
+    <strong>Official qualifier for Mr. Olympia Powerlifting 2026 – Las Vegas</strong>
+  </p>
+</section>
+
+<section>
+  <h2>Registrace / Registration</h2>
+  <a class="button"
+     href="mailto:Centraleuropecup@seznam.cz?subject=Athlete Registration IPL Central Europe 2026">
+     REGISTRACE ZÁVODNÍKŮ / ATHLETE REGISTRATION
+  </a>
+</section>
+
+<section>
+  <h2>Kontakt</h2>
+  <p>
+    <strong>Vlastimil Kužel</strong><br>
+    Prezident IPL pro Českou republiku
+  </p>
+  <p>
+    📞 +420 601 111 121<br>
+    ✉️ Centraleuropecup@seznam.cz
+  </p>
+</section>
+
+<footer>
+  <p>© 2026 IPL Central Europe Bench & Deadlift Cup</p>
+</footer>
+
+</body>
+</html>
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f4f4;
+  color: #222;
+}
+
+header {
+  background: #0f0f0f;
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.highlight {
+  color: #e10600;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.lang button {
+  margin: 8px;
+  padding: 6px 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+section {
+  background: white;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+h2 {
+  color: #e10600;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+.button {
+  display: inline-block;
+  padding: 14px 22px;
+  background: #e10600;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.button:hover {
+  background: #b30000;
+}
+
+footer {
+  background: #0f0f0f;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
